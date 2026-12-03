@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from app.routes import orders, products
 
 app = FastAPI(
-    title="E-Commerce API prd new version test now num 5 ",
+    title="E-Commerce API prd new version test now num 6 ",
     version="1.0.0"
 )
 
